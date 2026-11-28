@@ -1,72 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/subway-surfers.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/tic-tac-toe/tic-tac-toe.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/2048/2048.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/neon-snake/NEON-SNAKE.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/neon-snake/slither.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/memory-game.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/color-match.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/fruit-ninja.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/car-racing.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/bubble-blast-3d.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/connect-four.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/tower-stack.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/flappy-bird.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/ping-pong.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/chess-203.html</loc>
-</url>
-
-<url>
-<loc>https://shakeeljee254-oss.github.io/gamezone-203/games/ludo-king.html</loc>
-</url>
-
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/about.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/contact.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/privacy-policy.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/terms.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/disclaimer.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/2048/2048.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/bubble-blast-3d.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/car-racing.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/chess-203.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/color-match.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/connect-four.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/flappy-bird.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/fruit-ninja.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/ludo-king.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/memory-game.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/metro-rush.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/neon-snake/NEON-SNAKE.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/neon-snake/slither.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/ping-pong.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/subway-surfers.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/tic-tac-toe/tic-tac-toe.html</loc></url>
+  <url><loc>https://shakeeljee254-oss.github.io/gamezone-203/games/tower-stack.html</loc></url>
 </urlset>
