@@ -150,6 +150,19 @@
       font-size: 0.92rem;
       line-height: 1.5;
     }
+    .sidebar {
+      max-height: 100dvh;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(100, 116, 139, 0.35) transparent;
+    }
+    .sidebar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .sidebar::-webkit-scrollbar-thumb {
+      background: rgba(100, 116, 139, 0.35);
+      border-radius: 999px;
+    }
   </style>
 </head>
 <body>
@@ -384,6 +397,14 @@
           e.stopPropagation();
           const isOpen = dd.classList.toggle('open');
           btn.setAttribute('aria-expanded', String(isOpen));
+          if (isOpen) {
+            const sb = dd.closest('.sidebar');
+            if (sb) {
+              setTimeout(function () {
+                sb.scrollTo({ top: sb.scrollHeight, behavior: 'smooth' });
+              }, 30);
+            }
+          }
         });
         document.addEventListener('click', function (e) {
           if (!dd.contains(e.target)) {
@@ -404,4 +425,4 @@
   <script src="main.js"></script>
   <script src="script.js"></script>
 </body>
-</html>
+</html
