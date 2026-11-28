@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10194b"/><stop offset=".55" stop-color="#080d29"/><stop offset="1" stop-color="#02040f"/></linearGradient>
+ <linearGradient id="title" x2="1" y2="1"><stop stop-color="#fff59e"/><stop offset=".48" stop-color="#ffbe1a"/><stop offset="1" stop-color="#ff5e1a"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<g opacity=".16" stroke="#00f0ff"><path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200M0 420H1200M0 490H1200M0 560H1200"/><path d="M70 0V630M140 0V630M210 0V630M280 0V630M350 0V630M420 0V630M490 0V630M560 0V630M630 0V630M700 0V630M770 0V630M840 0V630M910 0V630M980 0V630M1050 0V630M1120 0V630"/></g>
+<circle cx="870" cy="310" r="205" fill="#b829ff" opacity=".12" filter="url(#glow)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+ <path d="M710 170 C820 100 960 150 960 245 C960 330 850 355 790 300 C730 245 790 190 850 215 C900 235 890 300 845 310 C800 320 770 365 810 405 C850 445 930 425 965 390" stroke="#00f0ff" stroke-width="27"/>
+ <path d="M710 170 C820 100 960 150 960 245 C960 330 850 355 790 300" stroke="#b829ff" stroke-width="7"/>
+ <circle cx="966" cy="390" r="14" fill="#14f16c" stroke="#14f16c"/>
+</g>
+<g fill="#fff"><circle cx="850" cy="215" r="7"/><circle cx="874" cy="215" r="7"/></g>
+<text x="72" y="120" fill="#00f0ff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="7">GAMEZONE 203</text>
+<text x="70" y="260" fill="url(#title)" font-family="Arial,sans-serif" font-size="88" font-weight="900">NEON SNAKE</text>
+<text x="75" y="330" fill="#f4f8ff" font-family="Arial,sans-serif" font-size="48" font-weight="800">203 BATTLE ARENA</text>
+<text x="78" y="400" fill="#9fb4e8" font-family="Arial,sans-serif" font-size="27">Battle AI rivals • Face the Neon Hydra Boss</text>
+<text x="78" y="445" fill="#9fb4e8" font-family="Arial,sans-serif" font-size="27">Unlock neon skins • Earn daily rewards</text>
+<rect x="76" y="500" width="285" height="62" rx="18" fill="#102c54" stroke="#00f0ff" stroke-width="2"/>
+<text x="218" y="540" text-anchor="middle" fill="#00f0ff" font-family="Arial,sans-serif" font-size="25" font-weight="800">PLAY FREE ONLINE</text>
+</svg>
