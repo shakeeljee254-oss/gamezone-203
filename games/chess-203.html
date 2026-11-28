@@ -479,6 +479,7 @@
       'use strict';
 
       const STORAGE_KEY = 'gz203_chess203_session_v1';
+      const HOME_URL = '../index.html'; // GameZone 203 home page
 
       const state = {
         isMatchActive: false,
@@ -523,9 +524,8 @@
         },
         completeNavigation() {
           UI.closeActiveMatchWarning();
-          try { if (window.history && window.history.replaceState) window.history.replaceState({ view: 'games-lobby' }, '', '#games'); } catch (_) {}
-          document.getElementById('chess-game-view').classList.add('hidden');
-          document.getElementById('games-lobby-view').classList.remove('hidden');
+          // Real navigation to the GameZone 203 home page (games/ folder -> site root)
+          window.location.href = HOME_URL;
         },
         relaunchGame() {
           try { if (window.history && window.history.replaceState) window.history.replaceState({ view: 'chess-203' }, '', '#chess-203'); } catch (_) {}
