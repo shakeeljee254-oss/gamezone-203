@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b20"/><stop offset=".55" stop-color="#14245a"/><stop offset="1" stop-color="#090d27"/></linearGradient>
+ <linearGradient id="cyan" x2="0" y2="1"><stop stop-color="#e7ffff"/><stop offset=".45" stop-color="#55eaff"/><stop offset="1" stop-color="#0877d5"/></linearGradient>
+ <linearGradient id="pink" x2="0" y2="1"><stop stop-color="#ffe2ff"/><stop offset=".5" stop-color="#d65cff"/><stop offset="1" stop-color="#7a2be2"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="900" cy="280" r="330" fill="#00dfff" opacity=".13" filter="url(#glow)"/>
+<circle cx="300" cy="450" r="260" fill="#a43cff" opacity=".12" filter="url(#glow)"/>
+<g stroke="#46dfff" stroke-opacity=".2" stroke-width="2">
+<path d="M0 100H1200M0 200H1200M0 300H1200M0 400H1200M0 500H1200"/>
+<path d="M100 0V630M200 0V630M300 0V630M400 0V630M500 0V630M600 0V630M700 0V630M800 0V630M900 0V630M1000 0V630M1100 0V630"/>
+</g>
+<g transform="translate(720 90)">
+ <rect x="0" y="0" width="390" height="390" rx="28" fill="#08152e" stroke="#3ce8ff" stroke-width="5"/>
+ <g>
+  <rect x="18" y="18" width="88" height="88" fill="#e8f2ff"/><rect x="106" y="18" width="88" height="88" fill="#24447b"/><rect x="194" y="18" width="88" height="88" fill="#e8f2ff"/><rect x="282" y="18" width="88" height="88" fill="#24447b"/>
+  <rect x="18" y="106" width="88" height="88" fill="#24447b"/><rect x="106" y="106" width="88" height="88" fill="#e8f2ff"/><rect x="194" y="106" width="88" height="88" fill="#24447b"/><rect x="282" y="106" width="88" height="88" fill="#e8f2ff"/>
+  <rect x="18" y="194" width="88" height="88" fill="#e8f2ff"/><rect x="106" y="194" width="88" height="88" fill="#24447b"/><rect x="194" y="194" width="88" height="88" fill="#e8f2ff"/><rect x="282" y="194" width="88" height="88" fill="#24447b"/>
+  <rect x="18" y="282" width="88" height="88" fill="#24447b"/><rect x="106" y="282" width="88" height="88" fill="#e8f2ff"/><rect x="194" y="282" width="88" height="88" fill="#24447b"/><rect x="282" y="282" width="88" height="88" fill="#e8f2ff"/>
+ </g>
+ <g font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle" font-size="78" font-weight="bold">
+  <text x="150" y="170" fill="#071326" stroke="#071326" stroke-width="5">♞</text><text x="150" y="166" fill="url(#cyan)">♞</text>
+  <text x="238" y="258" fill="#071326" stroke="#071326" stroke-width="5">♛</text><text x="238" y="254" fill="url(#pink)">♛</text>
+  <text x="62" y="346" fill="#071326" stroke="#071326" stroke-width="5">♜</text><text x="62" y="342" fill="url(#cyan)">♜</text>
+  <text x="326" y="346" fill="#071326" stroke="#071326" stroke-width="5">♚</text><text x="326" y="342" fill="url(#pink)">♚</text>
+ </g>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900">
+ <text x="82" y="215" font-size="45" fill="#63eaff" letter-spacing="8">GAMEZONE 203</text>
+ <text x="78" y="335" font-size="112" fill="#061326" stroke="#061326" stroke-width="14" paint-order="stroke">CHESS</text>
+ <text x="78" y="325" font-size="112" fill="url(#cyan)" stroke="#173c72" stroke-width="4" paint-order="stroke">CHESS</text>
+ <text x="82" y="435" font-size="102" fill="url(#pink)" stroke="#28164f" stroke-width="5" paint-order="stroke">203</text>
+ <text x="84" y="510" font-size="29" fill="#f4f8ff" letter-spacing="4">THINK • PLAN • CHECKMATE</text>
+</g>
+<g fill="#fff"><circle cx="620" cy="75" r="5"/><circle cx="670" cy="540" r="4"/><circle cx="1120" cy="70" r="5"/><circle cx="55" cy="565" r="4"/><circle cx="650" cy="260" r="3"/></g>
+<rect x="18" y="18" width="1164" height="594" rx="26" fill="none" stroke="#48e7ff" stroke-opacity=".55" stroke-width="3"/>
+</svg>
