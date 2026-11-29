@@ -183,5 +183,39 @@ function endGame() {
 
 startGame();
 </script>
+
+<!-- GameZone 203: Share This Game -->
+<style id="gz-share-style">
+#gz-share-game{position:fixed;right:18px;bottom:18px;z-index:99999;display:flex;align-items:center;gap:9px;padding:12px 17px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;font:700 14px/1.2 Arial,sans-serif;box-shadow:0 8px 26px rgba(0,0,0,.32);cursor:pointer;touch-action:manipulation}
+#gz-share-game:hover{filter:brightness(1.12);transform:translateY(-1px)}
+#gz-share-game:focus-visible{outline:3px solid #facc15;outline-offset:3px}
+@media(max-width:600px){#gz-share-game{right:12px;bottom:12px;padding:11px 14px;font-size:13px}}
+</style>
+<button id="gz-share-game" type="button" aria-label="Share this game"><span aria-hidden="true">↗</span> Share This Game</button>
+<script>
+(function(){
+ const btn=document.getElementById('gz-share-game');
+ if(!btn||btn.dataset.ready)return;
+ btn.dataset.ready='1';
+ btn.addEventListener('click',async function(){
+  const shareData={title:document.title||'GameZone 203',text:'Play this game for free on GameZone 203!',url:window.location.href};
+  if(navigator.share){
+   try{await navigator.share(shareData);}catch(error){if(error&&error.name==='AbortError')return;copyGameLink();}
+  }else{copyGameLink();}
+ });
+ async function copyGameLink(){
+  const url=window.location.href;
+  try{
+   if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url);}
+   else{
+    const field=document.createElement('textarea');field.value=url;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.select();
+    const copied=document.execCommand('copy');field.remove();if(!copied)throw new Error('Copy failed');
+   }
+   const old=btn.innerHTML;btn.textContent='✓ Link Copied!';setTimeout(()=>{btn.innerHTML=old;},2200);
+  }catch(error){window.prompt('Copy this game link:',url);}
+ }
+})();
+</script>
+
 </body>
 </html>
